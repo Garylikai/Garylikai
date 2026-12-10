@@ -10,6 +10,10 @@ I am a Ph.D. candidate in Applied Mathematics and Statistics on the Statistics T
 
 I have also conducted a literature-based technical study of reinforcement learning for climate model parameterization and multiagent adaptation to sea-level rise.
 
+## Selected technical projects
+
+- **Scalable Statistical Computing on SeaWulf:** Three completed AMS 598 projects covering large-scale regression inference, parallel PageRank, and distributed logistic regression. [Repository](https://github.com/Garylikai/seawulf)
+
 ## Methods and tools
 
 **Research methods:** Markov decision processes, Monte Carlo methods, temporal-difference learning, deep Q-networks, proximal policy optimization, simulation, experimental design, statistical modeling, and time series analysis
