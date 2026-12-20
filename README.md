@@ -4,12 +4,14 @@ I am a Ph.D. candidate in Applied Mathematics and Statistics on the Statistics T
 
 ## Research
 
-- **Reinforcement learning for blackjack:** Co-first author and co-corresponding author of an *AI* article comparing six reinforcement learning algorithms with basic strategy as doubling and splitting become available. [Article](https://doi.org/10.3390/ai7120541) · [Official code and data](https://github.com/Garylikai/blackjack)
+- **Reinforcement learning for blackjack:** Co-first author of an *AI* article comparing six reinforcement learning algorithms with basic strategy as doubling and splitting become available. [Article](https://doi.org/10.3390/ai7120541) · [Official code and data](https://github.com/Garylikai/blackjack)
+- **Cumulative tic-tac-toe:** First author of a *Stats* article combining combinatorial game theory with temporal-difference learning. [Article](https://doi.org/10.3390/stats9020028) · [Official implementation](https://github.com/Garylikai/cumulative-tictactoe)
+- **RL-QESA:** Co-first author of a paper on adaptive cooling for simulated annealing at the 2nd AI for Math Workshop at ICML 2025. [OpenReview](https://openreview.net/forum?id=4eAAIIBt3Q) · [Publication page](https://github.com/Garylikai/rl-qesa)
+- **Regional sea level prediction:** Coauthor of an article in *Ocean-Land-Atmosphere Research* on using structural equation modeling to predict regional sea levels. [Article](https://doi.org/10.34133/olar.0185)
 
-- **Cumulative tic-tac-toe:** First author of a peer-reviewed *Stats* article combining combinatorial game theory with temporal-difference reinforcement learning. [Article](https://doi.org/10.3390/stats9020028) · [Official implementation](https://github.com/Garylikai/cumulative-tictactoe)
-- **RL-QESA:** Co-first author of an AI for Math Workshop at ICML 2025 paper on reinforcement-learning-guided temperature control for simulated annealing. [Paper](https://openreview.net/pdf?id=4eAAIIBt3Q) · [Publication page](https://github.com/Garylikai/rl-qesa)
+Wei Zhu and I are the corresponding authors of the *AI* and *Stats* articles.
 
-I have also conducted a literature-based technical study of reinforcement learning for climate model parameterization and multiagent adaptation to sea-level rise.
+I also reviewed research on reinforcement learning for climate model parameterization and multi-agent adaptation to sea-level rise.
 
 ## Selected technical projects
 
@@ -19,7 +21,7 @@ I have also conducted a literature-based technical study of reinforcement learni
 
 **Research methods:** Markov decision processes, Monte Carlo methods, temporal-difference learning, deep Q-networks, proximal policy optimization, simulation, experimental design, statistical modeling, and time series analysis
 
-**Programming and research tools:** Python, R, SQL, Gymnasium, Stable-Baselines3, Git and GitHub, and LaTeX
+**Programming and research tools:** Python, R, SQL, Gymnasium, Stable-Baselines3, Slurm, GNU Parallel, MPI (mpi4py), Git, GitHub, and LaTeX
 
 ## Teaching
 
